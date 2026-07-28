@@ -1,232 +1,307 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1508,100:0d1117&height=140&section=header&text=KHEM%20JOSHI&fontSize=42&fontColor=FFD700&fontAlignY=60&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:000000,100:00C853&text=KHEM%20JOSHI&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=AI%20Engineer%20•%20Data%20Analyst%20•%20Full%20Stack%20Developer&descAlignY=60&animation=fadeIn"/>
 
-</div>
+<br>
 
-<table width="100%">
-<tr>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1200&color=00C853&center=true&vCenter=true&width=700&lines=Building+AI+Solutions;Creating+Modern+Web+Applications;Turning+Data+Into+Business+Insights;Always+Learning+Always+Building"/>
 
-<td width="290" valign="top" align="center">
+<br>
 
-<img src="assets/player-card.svg" width="270"/>
+<a href="https://khemjoshi.com.np">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00C853"/>
+</a>
 
-</td>
+<a href="https://github.com/khem75">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00C853"/>
+</a>
 
-<td valign="top">
+<a href="https://www.linkedin.com/in/khem-joshi-245865293">
+<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00C853"/>
+</a>
 
-### 👋 Hello, I'm
+<a href="mailto:khemjoshi75@gmail.com">
+<img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00C853"/>
+</a>
 
-# KHEM JOSHI
+<br><br>
 
-**AI Engineer • Data Analyst • Full Stack Developer**
-
-I build data-driven solutions and AI applications that solve real-world problems and create impact. Passionate about analytics, automation, and beautiful user experiences.
-
-📍 Based in Nepal &nbsp;·&nbsp; 🎓 BCA (AI & DS) &nbsp;·&nbsp; 🟢 Open to Work
-
-<br/>
-
-<table>
-<tr>
-<td align="center"><b>15+</b><br/><sub>Projects</sub></td>
-<td align="center"><b>40+</b><br/><sub>Repositories</sub></td>
-<td align="center"><b>1.5K+</b><br/><sub>Commits</sub></td>
-<td align="center"><b>250+</b><br/><sub>Stars</sub></td>
-<td align="center"><b>120+</b><br/><sub>Followers</sub></td>
-</tr>
-</table>
-
-> *"The goal is not to write code. The goal is to solve problems."*
-> — Khem Joshi
-
-</td>
-
-<td width="300" valign="top" align="center">
-
-**DEVELOPER RATING**
-
-<img src="https://quickchart.io/chart?c=%7B%22type%22%3A%20%22radar%22%2C%20%22data%22%3A%20%7B%22labels%22%3A%20%5B%22SQL%22%2C%20%22Python%22%2C%20%22Power%20BI%22%2C%20%22Data%20Analysis%22%2C%20%22ML%22%2C%20%22Web%20Dev%22%5D%2C%20%22datasets%22%3A%20%5B%7B%22label%22%3A%20%22Developer%20Rating%22%2C%20%22data%22%3A%20%5B95%2C%2092%2C%2094%2C%2096%2C%2088%2C%2089%5D%2C%20%22backgroundColor%22%3A%20%22rgba%28255%2C215%2C0%2C0.25%29%22%2C%20%22borderColor%22%3A%20%22%23FFD700%22%2C%20%22pointBackgroundColor%22%3A%20%22%23FFD700%22%2C%20%22borderWidth%22%3A%202%7D%5D%7D%2C%20%22options%22%3A%20%7B%22plugins%22%3A%20%7B%22legend%22%3A%20%7B%22display%22%3A%20false%7D%7D%2C%20%22scales%22%3A%20%7B%22r%22%3A%20%7B%22angleLines%22%3A%20%7B%22color%22%3A%20%22%23333333%22%7D%2C%20%22grid%22%3A%20%7B%22color%22%3A%20%22%23333333%22%7D%2C%20%22pointLabels%22%3A%20%7B%22color%22%3A%20%22%23ffffff%22%2C%20%22font%22%3A%20%7B%22size%22%3A%2013%7D%7D%2C%20%22ticks%22%3A%20%7B%22display%22%3A%20false%2C%20%22backdropColor%22%3A%20%22transparent%22%7D%2C%20%22suggestedMin%22%3A%200%2C%20%22suggestedMax%22%3A%20100%7D%7D%7D%7D&backgroundColor=%230d1117&width=420&height=360&version=3" width="290"/>
-
-</td>
-
-</tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
-
-<table width="100%">
-<tr valign="top">
-<td width="50%">
-
-**Languages**
-
-| | |
-|---|---|
-| Python | ![](https://progress-bar.dev/95/?width=180&color=ffd700) |
-| SQL | ![](https://progress-bar.dev/93/?width=180&color=ffd700) |
-| JavaScript | ![](https://progress-bar.dev/90/?width=180&color=ffd700) |
-| TypeScript | ![](https://progress-bar.dev/85/?width=180&color=ffd700) |
-| R | ![](https://progress-bar.dev/80/?width=180&color=ffd700) |
-| C++ | ![](https://progress-bar.dev/70/?width=180&color=ffd700) |
-
-</td>
-<td width="50%">
-
-**Tools & Technologies**
-
-![Power BI](https://img.shields.io/badge/-Power_BI-0d1117?style=flat-square&logo=powerbi&logoColor=FFD700)
-![Pandas](https://img.shields.io/badge/-Pandas-0d1117?style=flat-square&logo=pandas&logoColor=FFD700)
-![NumPy](https://img.shields.io/badge/-NumPy-0d1117?style=flat-square&logo=numpy&logoColor=FFD700)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=FFD700)
-![MySQL](https://img.shields.io/badge/-MySQL-0d1117?style=flat-square&logo=mysql&logoColor=FFD700)
-![Excel](https://img.shields.io/badge/-Excel-0d1117?style=flat-square&logo=microsoft-excel&logoColor=FFD700)
-![Git](https://img.shields.io/badge/-Git-0d1117?style=flat-square&logo=git&logoColor=FFD700)
-![GitHub](https://img.shields.io/badge/-GitHub-0d1117?style=flat-square&logo=github&logoColor=FFD700)
-![VS Code](https://img.shields.io/badge/-VS_Code-0d1117?style=flat-square&logo=visualstudiocode&logoColor=FFD700)
-![Jupyter](https://img.shields.io/badge/-Jupyter-0d1117?style=flat-square&logo=jupyter&logoColor=FFD700)
-![Streamlit](https://img.shields.io/badge/-Streamlit-0d1117?style=flat-square&logo=streamlit&logoColor=FFD700)
-![Figma](https://img.shields.io/badge/-Figma-0d1117?style=flat-square&logo=figma&logoColor=FFD700)
-![React](https://img.shields.io/badge/-React-0d1117?style=flat-square&logo=react&logoColor=FFD700)
-![Next.js](https://img.shields.io/badge/-Next.js-0d1117?style=flat-square&logo=next.js&logoColor=FFD700)
-![Tailwind](https://img.shields.io/badge/-Tailwind_CSS-0d1117?style=flat-square&logo=tailwindcss&logoColor=FFD700)
-
-</td>
-</tr>
-</table>
-
----
-
-## ⭐ Featured Projects
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### Coffee Sales Dashboard
-`Power BI` `SQL` `Excel`
-
-Interactive dashboard analyzing sales performance, customer behavior and product insights.
-
-[View Project →](#)
-
-</td>
-<td width="50%" valign="top">
-
-### TrailVerse Nepal
-`Next.js` `TypeScript` `Tailwind CSS`
-
-Modern tourism platform showcasing beautiful destinations of Nepal with interactive maps.
-
-[View Project →](#)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### NINE77 Store
-`Next.js` `Tailwind CSS` `TypeScript`
-
-Luxury clothing ecommerce store with smooth animations and premium UI.
-
-[View Project →](#)
-
-</td>
-<td width="50%" valign="top">
-
-### Personal Portfolio
-`Next.js` `Framer Motion` `Tailwind CSS`
-
-My personal portfolio website built with modern design and animations.
-
-[View Project →](https://khemjoshi.com.np/)
-
-</td>
-</tr>
-</table>
-
-<sub>⚠️ Swap the <code>#</code> links above with your real repo/live links.</sub>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=khem75&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=FFD700&icon_color=FFD700&text_color=c9d1d9&ring_color=FFD700" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khem75&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=FFD700&text_color=c9d1d9" width="42%"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=khem75&theme=github-dark-blue&hide_border=true&background=0D1117&ring=FFD700&fire=FFD700&currStreakLabel=FFD700" width="70%"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=khem75&theme=react-dark&hide_border=true&bg_color=0D1117&color=FFD700&line=FFD700&point=ffffff" width="90%"/>
+![](https://komarev.com/ghpvc/?username=khem75&style=for-the-badge&color=00C853)
 
 </div>
 
 ---
 
-## 🏆 Achievements
+# 💻 whoami
 
-| | |
-|---|---|
-| 🟢 **DataCamp** | Associate Data Analyst |
-| 🟠 **Power BI** | Dashboard Expert |
-| ⚪ **GitHub** | Star Achiever |
-| ⚫ **LeetCode** | Problem Solver |
-| 🔵 **Kaggle** | Competitions Participant |
+```bash
+khem@github:~$ whoami
+```
 
----
+```text
+Name        : Khem Joshi
 
-## 🚀 Journey So Far
+Education   : BCA (AI & Data Science)
 
-`2023 · BCA Journey Started` → `Python Programming` → `SQL & Data Analysis` → `Power BI Dashboards` → `Machine Learning` → `Full Stack Development` → `AI Engineering`
+Location    : Nepal 🇳🇵
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+Role        : AI Engineer
+              Data Analyst
+              Full Stack Developer
 
-**🛠️ Currently Working On**
-- AI-Powered Analytics Platform
-- Advanced Power BI Dashboards
-- Machine Learning Projects
-- Portfolio & Open Source
-
-</td>
-<td width="50%" valign="top">
-
-**🎯 2026 Goals**
-- [x] DataCamp Data Analyst Professional
-- [x] Microsoft Power BI PL-300
-- [ ] AWS Cloud Practitioner
-- [ ] Kaggle Expert
-
-</td>
-</tr>
-</table>
+Mission     : Build intelligent software that solves
+              real-world business problems using AI,
+              Data Analytics and Modern Web Technologies.
+```
 
 ---
 
-## 📡 Let's Connect
+# 🚀 About Me
+
+I enjoy building software that combines **Artificial Intelligence**, **Data Analytics**, and **Full Stack Development**.
+
+My work focuses on turning data into meaningful insights and transforming ideas into scalable products.
+
+### Current Focus
+
+- 🤖 Artificial Intelligence
+- 📊 Data Analytics
+- 🧠 Machine Learning
+- 🧩 Deep Learning
+- 💬 Natural Language Processing
+- 🌐 Full Stack Development
+- ⚡ Next.js Applications
+- 📈 Power BI Dashboards
+
+---
+
+# ⚡ Tech Stack
+
+## Programming Languages
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,r"/>
+
+</p>
+
+## Frontend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css"/>
+
+</p>
+
+## Backend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask"/>
+
+</p>
+
+## Database
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase"/>
+
+</p>
+
+## AI / ML
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
+
+</p>
+
+**Also Experienced With**
+
+- Pandas
+- NumPy
+- Scikit-Learn
+- OpenCV
+- Power BI
+- Excel
+- Git
+- GitHub
+
+---
+
+# 📂 Featured Projects
+
+## ☕ Coffee Sales Dashboard
+
+**Power BI • SQL • Excel**
+
+✔ Interactive Dashboard
+
+✔ KPI Reporting
+
+✔ Business Intelligence
+
+---
+
+## 🏔 TrailVerse Nepal
+
+**Next.js • TypeScript • Tailwind**
+
+Tourism platform showcasing Nepal with modern UI and interactive maps.
+
+---
+
+## 👕 NINE77
+
+**Next.js • TypeScript • Tailwind • Framer Motion**
+
+Luxury fashion e-commerce website featuring premium animations and responsive design.
+
+---
+
+## 🌐 Personal Portfolio
+
+Modern developer portfolio built using
+
+- Next.js
+- Framer Motion
+- Tailwind CSS
+
+🔗 https://khemjoshi.com.np
+
+---
+
+# 📈 GitHub Analytics
+
+<p align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=khem75&show_icons=true&theme=github_dark&hide_border=true&bg_color=000000&title_color=00C853&icon_color=00C853&text_color=8B949E"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khem75&layout=compact&theme=github_dark&hide_border=true&bg_color=000000&title_color=00C853&text_color=8B949E"/>
+
+</p>
+
+---
+
+<p align="center">
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=khem75&theme=github-dark&hide_border=true&background=000000&ring=00C853&fire=00C853&currStreakLabel=00C853"/>
+
+</p>
+
+---
+
+# 📊 Activity Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=khem75&theme=github-dark&bg_color=000000&color=00C853&line=00C853&point=FFFFFF&hide_border=true"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Trophy
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=khem75&theme=matrix&no-frame=true&margin-w=15&margin-h=15"/>
+
+</p>
+
+---
+
+# 📚 Currently Learning
+
+```yaml
+Artificial Intelligence
+
+Machine Learning
+
+Deep Learning
+
+Natural Language Processing
+
+Predictive Analytics
+
+Cloud Computing
+
+AWS
+
+MLOps
+
+Docker
+
+Advanced SQL
+```
+
+---
+
+# 🎯 2026 Goals
+
+```text
+✅ DataCamp Data Analyst
+
+✅ Microsoft Power BI
+
+🟨 AWS Cloud Practitioner
+
+🟨 TensorFlow Developer
+
+🟨 Kaggle Expert
+
+🟨 Open Source Contributor
+
+🟨 100+ Machine Learning Projects
+
+🟨 AI SaaS Products
+
+🟨 Global Freelance Clients
+```
+
+---
+
+# 📜 Certifications
+
+🏅 DataCamp
+
+🏅 Microsoft Power BI
+
+🏅 Snowflake AI Fast Track
+
+🏅 GitHub Student Developer Pack
+
+---
+
+# 🌍 Connect
+
+<p align="center">
+
+<a href="https://khemjoshi.com.np">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00C853"/>
+</a>
+
+<a href="https://github.com/khem75">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00C853"/>
+</a>
+
+<a href="https://linkedin.com/in/khem-joshi-245865293">
+<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00C853"/>
+</a>
+
+<a href="mailto:khemjoshi75@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=00C853"/>
+</a>
+
+</p>
+
+---
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-khemjoshi.com.np-0d1117?style=for-the-badge&logo=googlechrome&logoColor=FFD700)](https://khemjoshi.com.np/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-khem--joshi-0d1117?style=for-the-badge&logo=linkedin&logoColor=FFD700)](https://www.linkedin.com/in/khem-joshi-245865293)
-[![Gmail](https://img.shields.io/badge/Email-khemjoshi75%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=FFD700)](mailto:khemjoshi75@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-khem75-0d1117?style=for-the-badge&logo=github&logoColor=FFD700)](https://github.com/khem75)
+> *"The best way to predict the future is to build it."*
 
-</div>
-
-<div align="center">
-
-> *"Discipline is choosing between what you want now and what you want most."*
-
-![Profile Views](https://komarev.com/ghpvc/?username=khem75&color=ffd700&style=for-the-badge&label=VISITORS)
-
-**★ From data to decisions, from ideas to impact. ★**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1508,100:0d1117&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C853,100:000000&height=120&section=footer"/>
 
 </div>
