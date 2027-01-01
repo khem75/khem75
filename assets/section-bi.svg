@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 68" width="1120" height="68" role="img" aria-label="Data Analytics & Power BI Dashboards">
+  <defs>
+    <style>
+      @keyframes sweep {
+        0% { transform: translateX(-220px); opacity: 0; }
+        30% { opacity: 1; }
+        70% { opacity: 1; }
+        100% { transform: translateX(1120px); opacity: 0; }
+      }
+      .glow-line { animation: sweep 5.5s ease-in-out infinite; }
+    </style>
+    <linearGradient id="barBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10221a"/>
+      <stop offset="100%" stop-color="#0b1712"/>
+    </linearGradient>
+    <linearGradient id="sweepGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e0ad58" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e0ad58" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#52b788" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="secClip"><rect width="1120" height="68" rx="14"/></clipPath>
+  </defs>
+  <rect width="1120" height="68" rx="14" fill="url(#barBg)" stroke="#244233" stroke-width="1.2"/>
+  <circle cx="28" cy="34" r="5" fill="#52b788"/>
+  <text x="46" y="29" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="600" letter-spacing="1.5" fill="#e0ad58">01 // BUSINESS INTELLIGENCE</text>
+  <text x="46" y="50" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="20" font-weight="700" fill="#f8fafc">Data Analytics & Power BI Dashboards</text>
+  <rect class="glow-line" x="0" y="65" width="220" height="3" fill="url(#sweepGrad)" clip-path="url(#secClip)"/>
+</svg>

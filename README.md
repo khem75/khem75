@@ -5,25 +5,27 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1300&color=132A1E&center=true&vCenter=true&width=720&lines=Data+Analyst+%26+Power+BI+Architect;AI+%26+Computer+Vision+Builder;Full-Stack+React+%26+Three.js+Developer;Turning+Complex+Signals+Into+Clear+Decisions"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1300&color=52B788&center=true&vCenter=true&width=720&lines=Data+Analyst+%26+Power+BI+Architect;AI+%26+Computer+Vision+Builder;Full-Stack+React+%26+Three.js+Developer;Turning+Complex+Signals+Into+Clear+Decisions"/>
 </p>
 
 <p align="center">
   <a href="https://khemjoshi.tech/">
-    <img src="https://img.shields.io/badge/Interactive_Portfolio-132a1e?style=for-the-badge&logo=vercel&logoColor=f7f5f0"/>
+    <img src="https://img.shields.io/badge/Interactive_Portfolio-10221a?style=for-the-badge&logo=vercel&logoColor=e0ad58"/>
   </a>
   <a href="https://www.linkedin.com/in/khem-joshi-245865293">
-    <img src="https://img.shields.io/badge/LinkedIn-2e7d52?style=for-the-badge&logo=linkedin&logoColor=f7f5f0"/>
+    <img src="https://img.shields.io/badge/LinkedIn-10221a?style=for-the-badge&logo=linkedin&logoColor=52b788"/>
   </a>
   <a href="mailto:khemjoshi75@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-df512f?style=for-the-badge&logo=gmail&logoColor=f7f5f0"/>
+    <img src="https://img.shields.io/badge/Email_Me-10221a?style=for-the-badge&logo=gmail&logoColor=f06a49"/>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=khem75&style=for-the-badge&color=c8943f&label=VIEWS"/>
+  <img src="https://komarev.com/ghpvc/?username=khem75&style=for-the-badge&color=2e7d52&label=VIEWS"/>
 </p>
 
----
+<br/>
 
-## 📊 Data Analytics & Power BI Dashboards
+<p align="center">
+  <img src="./assets/section-bi.svg" width="100%" alt="Data Analytics & Power BI Dashboards"/>
+</p>
 
 | | Dashboard | Highlights | Stack | Repo |
 |---|---|---|---|---|
@@ -46,9 +48,11 @@
 
 </details>
 
----
+<br/>
 
-## 🌐 Web & AI Engineering
+<p align="center">
+  <img src="./assets/section-web.svg" width="100%" alt="Web Applications & Computer Vision"/>
+</p>
 
 | | Project | What it is | Built with |
 |---|---|---|---|
@@ -69,41 +73,41 @@
 
 </details>
 
----
-
-## ⚡ Toolkit & Certifications
+<br/>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,r,mysql,postgres,mongodb,supabase,react,vite,nextjs,ts,js,tailwind,threejs,nodejs,flask,tensorflow,pytorch,git,github" />
+  <img src="./assets/section-stack.svg" width="100%" alt="Toolkit, Certifications & Live GitHub Activity"/>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,r,mysql,postgres,mongodb,supabase,react,vite,nextjs,ts,js,tailwind,threejs,nodejs,flask,tensorflow,pytorch,git,github&theme=dark" />
 </p>
 
 <details>
-<summary><strong>📜 Certifications & 2027 Learning Track</strong></summary>
+<summary><strong>📜 Click to view Certifications & 2027 Learning Track</strong></summary>
 
 - **Certifications**: DataCamp Data Analyst · Microsoft Power BI · Snowflake AI Fast Track · GitHub Student Developer Pack
 - **Focus Areas**: Deep Learning · NLP · Predictive Analytics · MLOps · Docker · AWS · Advanced SQL
 
 </details>
 
+<br/>
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=khem75&show_icons=true&hide_border=true&bg_color=0b1712&title_color=52b788&icon_color=e0ad58&text_color=cfe0d6"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khem75&layout=compact&hide_border=true&bg_color=0b1712&title_color=52b788&text_color=cfe0d6"/>
+</p>
+
+<p align="center">
+  <img width="72%" src="https://github-readme-streak-stats.herokuapp.com/?user=khem75&hide_border=true&background=0b1712&border=244233&ring=52b788&fire=e0ad58&currStreakLabel=52b788&sideLabels=9fb8aa&dates=84a392&currStreakNum=f8fafc&sideNums=f8fafc"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=khem75&bg_color=0b1712&color=9fb8aa&line=52b788&point=e0ad58&area=true&hide_border=true"/>
+</p>
+
 ---
 
-## 📈 GitHub Analytics
-
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=khem75&show_icons=true&hide_border=true&bg_color=f6f4f0&title_color=132a1e&icon_color=c8943f&text_color=526058"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khem75&layout=compact&hide_border=true&bg_color=f6f4f0&title_color=132a1e&text_color=526058"/>
-</p>
-
-<p align="center">
-  <img width="72%" src="https://github-readme-streak-stats.herokuapp.com/?user=khem75&hide_border=true&background=f6f4f0&border=dcd6ca&ring=2e7d52&fire=df512f&currStreakLabel=132a1e&sideLabels=526058&dates=6b7268&currStreakNum=132a1e&sideNums=132a1e"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=khem75&bg_color=f6f4f0&color=132a1e&line=2e7d52&point=df512f&area=true&hide_border=true"/>
-</p>
-
----
-
-<p align="center">
-  <em>“The best way to predict the future is to build it.”</em> · <a href="https://khemjoshi.tech/">khemjoshi.tech</a>
+  <em>“Turning raw data into living systems.”</em> · <a href="https://khemjoshi.tech/">khemjoshi.tech</a>
 </p>
