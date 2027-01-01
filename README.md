@@ -27,16 +27,16 @@
   <img src="./assets/section-bi.svg" width="100%" alt="Data Analytics & Power BI Dashboards"/>
 </p>
 
-| | Dashboard | Highlights | Stack | Repo |
+| | Dashboard | Highlights | Stack | Action |
 |---|---|---|---|---|
-| 01 | **Zomato Sales Analytics** | 822 cities, 150K+ orders, 987M sales value & Top-N filters | `Power BI` `DAX` | [Repo ↗](https://github.com/khem75/Zomato-Power-BI-Dashboard) |
-| 02 | **Carbon Emission BI** | 2015–2022 lifecycle emissions (-47.17%) & category breakdown | `Power BI` `Analytics` | [Repo ↗](https://github.com/khem75/carbon-emisson-dashboard-powerbi) |
-| 03 | **Car Sales Dashboard** | 745.57K sales, $393.72K budget & 21.4% growth across segments | `Power BI` `DAX` | [Repo ↗](https://github.com/khem75/car-sales-dahboard-powerbi) |
-| 04 | **HR Analytics (Attrition)** | Workforce attrition drivers by tenure, salary slab & job role | `Power BI` `Excel` | [Repo ↗](https://github.com/khem75/HR-anayltics-dashboard-bi) |
-| 05 | **Coffee Store Sales** | Interactive retail KPI reporting, store filters & order trends | `Power BI` `React` | [Repo ↗](https://github.com/khem75/-Coffee-Sales-Dashboard) |
-| 06 | **Heart Disease Analysis** | Exploratory clinical risk-factor analysis & health indicators | `Python` `Power BI` | [Repo ↗](https://github.com/khem75/Heart-Disease-Analysis-Dashboard) |
-| 07 | **Bike Store Sales** | Multi-store revenue, customer & category SQL-backed BI | `Power BI` `SQL` | [Repo ↗](https://github.com/khem75/BIKE-STORE-SALES) |
-| 08 | **Ecom Express & World Cup** | Delivery SLA logistics & FIFA 2022 tournament performance | `Power BI` `SQL` | [Ecom](https://github.com/khem75/ECOM-EXPRESS) · [WC22](https://github.com/khem75/world_cup-dashboard) |
+| 01 | **Zomato Sales Analytics** | 822 cities, 150K+ orders, 987M sales value & Top-N filters | `Power BI` `DAX` | [![Repo](https://img.shields.io/badge/Open_Repo-10221a?style=flat-square&logo=github&logoColor=52b788)](https://github.com/khem75/Zomato-Power-BI-Dashboard) |
+| 02 | **Carbon Emission BI** | 2015–2022 lifecycle emissions (-47.17%) & category breakdown | `Power BI` `Analytics` | [![Repo](https://img.shields.io/badge/Open_Repo-10221a?style=flat-square&logo=github&logoColor=52b788)](https://github.com/khem75/carbon-emisson-dashboard-powerbi) |
+| 03 | **Car Sales Dashboard** | 745.57K sales, $393.72K budget & 21.4% growth across segments | `Power BI` `DAX` | [![Repo](https://img.shields.io/badge/Open_Repo-10221a?style=flat-square&logo=github&logoColor=52b788)](https://github.com/khem75/car-sales-dahboard-powerbi) |
+| 04 | **HR Analytics (Attrition)** | Workforce attrition drivers by tenure, salary slab & job role | `Power BI` `Excel` | [![Repo](https://img.shields.io/badge/Open_Repo-10221a?style=flat-square&logo=github&logoColor=52b788)](https://github.com/khem75/HR-anayltics-dashboard-bi) |
+| 05 | **Coffee Store Sales** | Interactive retail KPI reporting, store filters & order trends | `Power BI` `React` | [![Repo](https://img.shields.io/badge/Open_Repo-10221a?style=flat-square&logo=github&logoColor=52b788)](https://github.com/khem75/-Coffee-Sales-Dashboard) |
+| 06 | **Heart Disease Analysis** | Exploratory clinical risk-factor analysis & health indicators | `Python` `Power BI` | [![Repo](https://img.shields.io/badge/Open_Repo-10221a?style=flat-square&logo=github&logoColor=52b788)](https://github.com/khem75/Heart-Disease-Analysis-Dashboard) |
+| 07 | **Bike Store Sales** | Multi-store revenue, customer & category SQL-backed BI | `Power BI` `SQL` | [![Repo](https://img.shields.io/badge/Open_Repo-10221a?style=flat-square&logo=github&logoColor=52b788)](https://github.com/khem75/BIKE-STORE-SALES) |
+| 08 | **Ecom Express & World Cup** | Delivery SLA logistics & FIFA 2022 tournament performance | `Power BI` `SQL` | [![Ecom](https://img.shields.io/badge/Ecom-10221a?style=flat-square&logo=github&logoColor=e0ad58)](https://github.com/khem75/ECOM-EXPRESS) [![WC22](https://img.shields.io/badge/WC22-10221a?style=flat-square&logo=github&logoColor=52b788)](https://github.com/khem75/world_cup-dashboard) |
 
 <details>
 <summary><strong>🔍 Click to explore key BI insights & analytical methodology</strong></summary>
@@ -54,13 +54,13 @@
   <img src="./assets/section-web.svg" width="100%" alt="Web Applications & Computer Vision"/>
 </p>
 
-| | Project | What it is | Built with |
-|---|---|---|---|
-| 01 | **[Personal Portfolio](https://khemjoshi.tech/)** | Interactive Data Analyst & Developer portfolio with live Coffee BI & 3D Himalayan Belt | `React` `Vite` `Three.js` `Framer Motion` |
-| 02 | **[TrailVerse Nepal](https://trailverse-nepal.vercel.app/)** | Interactive trekking & route discovery platform across Nepal | `TypeScript` `React` |
-| 03 | **[NINE77 Streetwear](https://nine77-store.vercel.app)** | Luxury streetwear storefront with WhatsApp ordering | `Next.js` `TailwindCSS` |
-| 04 | **[Finance Pulse](https://myfinancemate.vercel.app/)** | Personal finance & investment budgeting web app | `Python` `Web App` |
-| 05 | **Person Re-Identification & Lung Cancer AI** | Cross-camera deep learning re-ID & ML clinical screening pipeline | `Python` `OpenCV` `Scikit-Learn` |
+| | Project | What it is | Built with | Launch |
+|---|---|---|---|---|
+| 01 | **Personal Portfolio** | Interactive Data Analyst & Developer portfolio with live Coffee BI & 3D Himalayan Belt | `React` `Vite` `Three.js` | [![Live](https://img.shields.io/badge/Live_Site-2e7d52?style=flat-square&logo=vercel&logoColor=f8fafc)](https://khemjoshi.tech/) |
+| 02 | **TrailVerse Nepal** | Interactive trekking & route discovery platform across Nepal | `TypeScript` `React` | [![Live](https://img.shields.io/badge/Live_Site-2e7d52?style=flat-square&logo=vercel&logoColor=f8fafc)](https://trailverse-nepal.vercel.app/) |
+| 03 | **NINE77 Streetwear** | Luxury streetwear storefront with WhatsApp ordering | `Next.js` `TailwindCSS` | [![Live](https://img.shields.io/badge/Live_Site-2e7d52?style=flat-square&logo=vercel&logoColor=f8fafc)](https://nine77-store.vercel.app) |
+| 04 | **Finance Pulse** | Personal finance & investment budgeting web app | `Python` `Web App` | [![Live](https://img.shields.io/badge/Live_Site-2e7d52?style=flat-square&logo=vercel&logoColor=f8fafc)](https://myfinancemate.vercel.app/) |
+| 05 | **Person Re-ID & Lung Cancer AI** | Cross-camera deep learning re-ID & ML clinical screening pipeline | `Python` `OpenCV` `Scikit-Learn` | [![Profile](https://img.shields.io/badge/AI_Builds-10221a?style=flat-square&logo=github&logoColor=e0ad58)](https://github.com/khem75) |
 
 <details>
 <summary><strong>🤖 Click to explore AI, Computer Vision & Systems builds</strong></summary>
