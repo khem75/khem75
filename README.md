@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://khemjoshi.tech/">
-    <img src="./assets/hero-portfolio.svg" width="100%" alt="Khem Raj Joshi — Turning raw data into living systems"/>
+    <img src="./assets/hero-portfolio.svg?v=3" width="100%" alt="Khem Raj Joshi — Turning raw data into living systems"/>
   </a>
 </p>
 
@@ -24,7 +24,7 @@
 <br/>
 
 <p align="center">
-  <img src="./assets/section-bi.svg" width="100%" alt="Data Analytics & Power BI Dashboards"/>
+  <img src="./assets/section-bi.svg?v=3" width="100%" alt="Data Analytics & Power BI Dashboards"/>
 </p>
 
 | | Dashboard | Highlights | Stack | Action |
@@ -51,7 +51,7 @@
 <br/>
 
 <p align="center">
-  <img src="./assets/section-web.svg" width="100%" alt="Web Applications & Computer Vision"/>
+  <img src="./assets/section-web.svg?v=3" width="100%" alt="Web Applications & Computer Vision"/>
 </p>
 
 | | Project | What it is | Built with | Launch |
@@ -76,7 +76,7 @@
 <br/>
 
 <p align="center">
-  <img src="./assets/section-stack.svg" width="100%" alt="Toolkit, Certifications & Live GitHub Activity"/>
+  <img src="./assets/section-stack.svg?v=3" width="100%" alt="Toolkit, Certifications & Live GitHub Activity"/>
 </p>
 
 <p align="center">
