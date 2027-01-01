@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Khem Joshi — AI engineer, data analyst and full stack developer in Nepal"/>
+  <a href="https://khemjoshi.tech/">
+    <img src="./assets/hero-portfolio.svg" width="100%" alt="Khem Raj Joshi — Turning raw data into living systems"/>
+  </a>
 </p>
 
 <p align="center">
