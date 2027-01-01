@@ -53,10 +53,10 @@
 | | Project | What it is | Built with |
 |---|---|---|---|
 | 01 | **[Personal Portfolio](https://khemjoshi.tech/)** | Interactive Data Analyst & Developer portfolio with live Coffee BI & 3D Himalayan Belt | `React` `Vite` `Three.js` `Framer Motion` |
-| 02 | **[Shivshakti Electricals](https://shivshaktielectricals.com.np)** | Responsive electrical hardware catalog & customer portal in Nepal | `React` `Vite` |
-| 03 | **[TrailVerse Nepal](https://trailverse-nepal.vercel.app/)** | Interactive trekking & route discovery platform across Nepal | `TypeScript` `React` |
-| 04 | **[NINE77 Streetwear](https://nine77-store.vercel.app)** | Luxury streetwear storefront with WhatsApp ordering | `Next.js` `TailwindCSS` |
-| 05 | **[Finance Pulse](https://myfinancemate.vercel.app/)** | Personal finance & investment budgeting web app | `Python` `Web App` |
+| 02 | **[TrailVerse Nepal](https://trailverse-nepal.vercel.app/)** | Interactive trekking & route discovery platform across Nepal | `TypeScript` `React` |
+| 03 | **[NINE77 Streetwear](https://nine77-store.vercel.app)** | Luxury streetwear storefront with WhatsApp ordering | `Next.js` `TailwindCSS` |
+| 04 | **[Finance Pulse](https://myfinancemate.vercel.app/)** | Personal finance & investment budgeting web app | `Python` `Web App` |
+| 05 | **Person Re-Identification & Lung Cancer AI** | Cross-camera deep learning re-ID & ML clinical screening pipeline | `Python` `OpenCV` `Scikit-Learn` |
 
 <details>
 <summary><strong>🤖 Click to explore AI, Computer Vision & Systems builds</strong></summary>
